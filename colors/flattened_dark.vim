@@ -294,6 +294,7 @@ hi SyntasticStyleWarning                   term=standout cterm=standout guibg=#0
 hi link SyntasticWarningSign               Todo
 hi link Tag                                Special
 hi link Typedef                            Type
+hi link Whitespace                         SpecialKey
 
 hi link diffAdded                          Statement
 hi link diffBDiffer                        WarningMsg
