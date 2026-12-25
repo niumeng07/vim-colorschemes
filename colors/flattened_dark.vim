@@ -10,7 +10,7 @@ endif
 
 let colors_name = 'flattened_dark'
 
-hi Normal                                  ctermfg=12  ctermbg=8  guifg=#839496  guibg=#002b36  gui=NONE
+hi Normal                                  ctermfg=12  ctermbg=8  guifg=#839496  guibg=#002B36  gui=NONE
 
 set background=dark
 
@@ -23,13 +23,13 @@ hi Cursor                                  ctermfg=8  ctermbg=12  guifg=#002b36 
 hi CursorColumn                            ctermbg=0  guibg=#073642  gui=NONE term=standout cterm=NONE
 hi CursorLine                              term=standout cterm=NONE  ctermbg=0  guibg=#00313d gui=NONE guisp=#93a1a1
 hi CursorLineNr                            cterm=NONE term=standout ctermfg=grey guifg=#aaaaaa gui=NONE
-hi LineNr                                  cterm=NONE term=standout ctermfg=darkgrey guifg=#586e75  gui=NONE guibg=#002b36
+hi LineNr                                  cterm=NONE term=standout ctermfg=darkgrey guifg=#586e75  gui=NONE guibg=#002B36
 hi DiffAdd                                 ctermfg=2  ctermbg=0  guifg=#719e07  guibg=#073642  guisp=#719e07  gui=NONE
 hi DiffChange                              ctermfg=3  ctermbg=0  guifg=#b58900  guibg=#073642  guisp=#b58900  gui=NONE
 hi DiffDelete                              ctermfg=1  ctermbg=0  guifg=#dc322f  guibg=#073642  gui=NONE
 hi DiffText                                ctermfg=4  ctermbg=0  guifg=#268bd2  guibg=#073642  guisp=#268bd2  gui=NONE
 hi Directory                               ctermfg=4  guifg=#268bd2  gui=NONE
-hi Error                                   cterm=NONE  ctermfg=1  ctermbg=NONE  guifg=#dc322f  guibg=#002b36  gui=NONE
+hi Error                                   cterm=NONE  ctermfg=1  ctermbg=NONE  guifg=#dc322f  guibg=#002B36  gui=NONE
 hi ErrorMsg                                cterm=reverse  ctermfg=1  ctermbg=NONE  guifg=#dc322f  guibg=NONE gui=reverse
 hi FoldColumn                              ctermfg=12  ctermbg=0  guifg=#839496  guibg=#073642  gui=NONE
 hi Folded                                  cterm=NONE,underline  ctermfg=12  ctermbg=0  guifg=#839496  guibg=#073642  guisp=#002b36  gui=NONE
@@ -39,16 +39,16 @@ hi IncSearch                               cterm=standout  ctermfg=9  guifg=#cb4
 hi MatchParen                              cterm=NONE ctermfg=white ctermbg=10  guifg=#dc322f  guibg=#586e75  gui=NONE
 hi ModeMsg                                 ctermfg=4  guifg=#268bd2  gui=NONE
 hi MoreMsg                                 ctermfg=4  guifg=#268bd2  gui=NONE
-hi NonText                                 cterm=NONE gui=NONE ctermfg=008 guifg=#002b36 guibg=#002b36
+hi NonText                                 cterm=NONE gui=NONE ctermfg=008 guifg=#002b36 guibg=#002B36
 hi NormalFloat                             term=standout cterm=NONE  ctermbg=0  guibg=#00313d gui=NONE guisp=#93a1a1
 hi Pmenu                                   ctermbg=grey guibg=#073642
 hi PmenuSbar                               cterm=reverse  ctermfg=7  ctermbg=12  guifg=#eee8d5  guibg=#839496  gui=reverse
 hi PmenuSel                                cterm=reverse  ctermfg=008 ctermbg=002  guifg=#586e75  guibg=#00313d gui=reverse
-hi PmenuThumb                              cterm=reverse  ctermfg=12  ctermbg=8  guifg=#839496  guibg=#002b36  gui=reverse
+hi PmenuThumb                              cterm=reverse  ctermfg=12  ctermbg=8  guifg=#839496  guibg=#002B36  gui=reverse
 hi PreProc                                 cterm=NONE  ctermfg=1  guifg=#cb4b16  gui=NONE
 hi Question                                cterm=NONE  ctermfg=6  guifg=#2aa198  gui=NONE
 hi Search                                  cterm=reverse  ctermfg=3 ctermbg=NONE  guifg=#b58900  guibg=NONE  gui=reverse
-hi SignColumn                              cterm=NONE  ctermfg=12 ctermbg=008 guibg=#002b36 guifg=#839496 gui=NONE
+hi SignColumn                              cterm=NONE  ctermfg=12 ctermbg=008 guibg=#002B36 guifg=#839496 gui=NONE
 hi Special                                 cterm=NONE  ctermfg=2  guifg=#719e07  gui=NONE
 hi SpecialKey                              cterm=NONE  ctermfg=11  ctermbg=0  guifg=#657b83  guibg=#073642  gui=NONE
 hi SpellBad                                cterm=undercurl  ctermfg=NONE  ctermbg=NONE  guisp=#dc322f  gui=undercurl
@@ -67,7 +67,7 @@ hi Type                                    ctermfg=3  guifg=#b58900  gui=NONE
 hi Underlined                              ctermfg=13  guifg=#6c71c4  gui=NONE
 hi VarId                                   ctermfg=4  guifg=#268bd2  gui=NONE
 hi VertSplit                               ctermbg=000 ctermfg=008 guibg=#00313d guifg=#002b36 gui=reverse
-hi Visual                                  cterm=reverse  ctermfg=10  term=standout ctermbg=235 guifg=#586e75  guibg=#002b36  gui=reverse
+hi Visual                                  cterm=reverse  ctermfg=10  term=standout ctermbg=235 guifg=#586e75  guibg=#002B36  gui=reverse
 hi VisualNOS                               cterm=reverse  ctermbg=0  ctermbg=NONE  guibg=#073642  guifg=NONE  gui=reverse
 hi WarningMsg                              cterm=NONE  ctermfg=9  guifg=#dc322f  gui=NONE
 hi WildMenu                                cterm=reverse  ctermfg=7  ctermbg=0  guifg=#eee8d5  guibg=#073642 gui=reverse
@@ -86,10 +86,10 @@ hi ClapNoMatchesFound                      cterm=reverse ctermfg=8 ctermbg=2 gui
 hi Operator                                ctermfg=75 guifg=#8abeb7
 hi WinSeparator                            guifg=#00313d
 
-hi Lf_hl_popup_inputText            ctermfg=117 ctermbg=239 cterm=NONE  guifg=#87ceeb guibg=#002b36 gui=NONE
+hi Lf_hl_popup_inputText            ctermfg=117 ctermbg=239 cterm=NONE  guifg=#87ceeb guibg=#002B36 gui=NONE
 hi Lf_hl_popup_window               ctermfg=255 ctermbg=237 cterm=NONE  guifg=#999999 guibg=#00313d
 hi Lf_hl_popup_blank                ctermbg=239 cterm=NONE              guifg=#002b36 guibg=#00313d gui=NONE
-hi Lf_hl_cursorline                 ctermfg=226 ctermbg=1 cterm=reverse guifg=#999999 guibg=#002b36 gui=reverse
+hi Lf_hl_cursorline                 ctermfg=226 ctermbg=1 cterm=reverse guifg=#999999 guibg=#002B36 gui=reverse
 
 hi default link WhichKey            None
 hi default link WhichKeySeperator   Visual
@@ -216,7 +216,7 @@ hi pandocSuperscriptTable                  ctermfg=4  guifg=#268bd2  gui=NONE
 hi pandocTable                             ctermfg=4  guifg=#268bd2  gui=NONE
 hi pandocTableStructure                    ctermfg=4  guifg=#268bd2  gui=NONE
 hi pandocTableZebraDark                    ctermfg=4  ctermbg=0  guifg=#268bd2  guibg=#073642  gui=NONE
-hi pandocTableZebraLight                   ctermfg=4  ctermbg=8  guifg=#268bd2  guibg=#002b36  gui=NONE
+hi pandocTableZebraLight                   ctermfg=4  ctermbg=8  guifg=#268bd2  guibg=#002B36  gui=NONE
 hi pandocTitleBlock                        ctermfg=4  guifg=#268bd2  gui=NONE
 hi pandocTitleBlockTitle                   cterm=NONE  ctermfg=4  guifg=#268bd2  gui=NONE
 hi pandocTitleComment                      cterm=NONE  ctermfg=4  guifg=#268bd2  gui=NONE
@@ -228,16 +228,16 @@ hi pandocVerbatimInlineTable               ctermfg=4  guifg=#268bd2  gui=NONE
 
 hi mkdLineBreak                            guifg=Gray50 guibg=bg gui=bold  ctermfg=17 ctermbg=bg cterm=bold
 
-hi perlHereDoc                             ctermfg=14  ctermbg=8  guifg=#93a1a1  guibg=#002b36  gui=NONE
-hi perlStatementFileDesc                   ctermfg=6  ctermbg=8  guifg=#2aa198  guibg=#002b36  gui=NONE
-hi perlVarPlain                            ctermfg=3  ctermbg=8  guifg=#b58900  guibg=#002b36  gui=NONE
+hi perlHereDoc                             ctermfg=14  ctermbg=8  guifg=#93a1a1  guibg=#002B36  gui=NONE
+hi perlStatementFileDesc                   ctermfg=6  ctermbg=8  guifg=#2aa198  guibg=#002B36  gui=NONE
+hi perlVarPlain                            ctermfg=3  ctermbg=8  guifg=#b58900  guibg=#002B36  gui=NONE
 
-hi rubyDefine                              cterm=NONE  ctermfg=14  ctermbg=8  guifg=#93a1a1  guibg=#002b36  gui=NONE
+hi rubyDefine                              cterm=NONE  ctermfg=14  ctermbg=8  guifg=#93a1a1  guibg=#002B36  gui=NONE
 
-hi texMathMatcher                          ctermfg=3  ctermbg=8  guifg=#b58900  guibg=#002b36  gui=NONE
-hi texMathZoneX                            ctermfg=3  ctermbg=8  guifg=#b58900  guibg=#002b36  gui=NONE
-hi texRefLabel                             ctermfg=3  ctermbg=8  guifg=#b58900  guibg=#002b36  gui=NONE
-hi texStatement                            ctermfg=6  ctermbg=8  guifg=#2aa198  guibg=#002b36  gui=NONE
+hi texMathMatcher                          ctermfg=3  ctermbg=8  guifg=#b58900  guibg=#002B36  gui=NONE
+hi texMathZoneX                            ctermfg=3  ctermbg=8  guifg=#b58900  guibg=#002B36  gui=NONE
+hi texRefLabel                             ctermfg=3  ctermbg=8  guifg=#b58900  guibg=#002B36  gui=NONE
+hi texStatement                            ctermfg=6  ctermbg=8  guifg=#2aa198  guibg=#002B36  gui=NONE
 
 hi vimCmdSep                               cterm=NONE  ctermfg=4  guifg=#268bd2  gui=NONE
 hi vimCommand                              ctermfg=3  guifg=#b58900  gui=NONE
@@ -269,28 +269,28 @@ hi link SpecialChar                        Special
 hi link SpecialComment                     Special
 hi link StorageClass                       Type
 hi link Structure                          Type
-hi SyntasticError                          term=standout cterm=standout guibg=#002b36 ctermfg=NONE  ctermbg=NONE  guisp=#dc322f  gui=undercurl
-hi YcmErrorSign                            ctermfg=008 guibg=#002b36
-hi YcmWarningSign                          ctermfg=008 guibg=#002b36
-hi VistaIcon                               ctermbg=008 ctermfg=143 guibg=#002b36
-hi VistaLineNr                             ctermbg=008 ctermfg=239 guibg=#002b36
-hi VistaColon                              ctermbg=008 ctermfg=239 guibg=#002b36
-hi VistaTag                                ctermbg=008 ctermfg=246 guibg=#002b36
-hi TagbarHighlight                         ctermbg=008 guibg=#002b36
-hi SignifyLineAdd                          ctermbg=008 guibg=#002b36
-hi SignifyLineChange                       ctermbg=008 guibg=#002b36
-hi SignifyLineChangeDelete                 ctermbg=008 guibg=#002b36
-hi SignifyLineDelete                       ctermbg=008 guibg=#002b36
-hi SignifyLineDeleteFirstLine              ctermbg=008 guibg=#002b36
-hi SignifySignAdd                          ctermbg=008 guibg=#002b36
-hi SignifySignChange                       ctermbg=008 guibg=#002b36
+hi SyntasticError                          term=standout cterm=standout guibg=#002B36 ctermfg=NONE  ctermbg=NONE  guisp=#dc322f  gui=undercurl
+hi YcmErrorSign                            ctermfg=008 guibg=#002B36
+hi YcmWarningSign                          ctermfg=008 guibg=#002B36
+hi VistaIcon                               ctermbg=008 ctermfg=143 guibg=#002B36
+hi VistaLineNr                             ctermbg=008 ctermfg=239 guibg=#002B36
+hi VistaColon                              ctermbg=008 ctermfg=239 guibg=#002B36
+hi VistaTag                                ctermbg=008 ctermfg=246 guibg=#002B36
+hi TagbarHighlight                         ctermbg=008 guibg=#002B36
+hi SignifyLineAdd                          ctermbg=008 guibg=#002B36
+hi SignifyLineChange                       ctermbg=008 guibg=#002B36
+hi SignifyLineChangeDelete                 ctermbg=008 guibg=#002B36
+hi SignifyLineDelete                       ctermbg=008 guibg=#002B36
+hi SignifyLineDeleteFirstLine              ctermbg=008 guibg=#002B36
+hi SignifySignAdd                          ctermbg=008 guibg=#002B36
+hi SignifySignChange                       ctermbg=008 guibg=#002B36
 hi link SyntasticErrorSign                 Error
 hi link SyntasticStyleErrorLine            SyntasticErrorLine
 hi link SyntasticStyleErrorSign            SyntasticErrorSign
 hi link SyntasticStyleWarningLine          SyntasticWarningLine
 hi link SyntasticStyleWarningSign          SyntasticWarningSign
-hi SyntasticWarning                        ctermbg=NONE term=standout cterm=standout guibg=#002b36 guisp=#6c71c4  gui=undercurl
-hi SyntasticStyleWarning                   term=standout cterm=standout guibg=#002b36
+hi SyntasticWarning                        ctermbg=NONE term=standout cterm=standout guibg=#002B36 guisp=#6c71c4  gui=undercurl
+hi SyntasticStyleWarning                   term=standout cterm=standout guibg=#002B36
 hi link SyntasticWarningSign               Todo
 hi link Tag                                Special
 hi link Typedef                            Type
@@ -346,7 +346,7 @@ hi clear helpLeadBlank
 hi clear helpNormal
 hi clear pandocTableStructre
 
-hi FloatermBorder guibg=#002b36
+hi FloatermBorder guibg=#002B36
 
 hi ExtraWhitespace ctermbg=darkgrey guibg=#383838
 autocmd FileType cpp,hpp,cc,hh,c,h,py,java,scala au BufWinEnter * match ExtraWhitespace /\s\+$\| \+\ze\t\+\|\t\+\zs \+/
